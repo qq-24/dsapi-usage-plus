@@ -14,8 +14,10 @@ DeepSeek 官方 API 用量页增强仪表盘（Tampermonkey 用户脚本）。�
 ## 安装
 
 1. 安装 Tampermonkey；
-2. 安装 [deepseek-usage-plus.user.js](deepseek-usage-plus.user.js)（GitHub raw 直装）；Greasy Fork 新列表：*发布后补充链接*；
+2. 浏览器打开 raw 安装链接 <https://raw.githubusercontent.com/qq-24/dsapi-usage-plus/main/deepseek-usage-plus.user.js>（Tampermonkey 会弹出安装页），或下载 [deepseek-usage-plus.user.js](deepseek-usage-plus.user.js) 后拖入浏览器；
 3. 登录 https://platform.deepseek.com/usage 。
+
+> 分发渠道说明：本仓库为**唯一分发渠道**（2026-12-29 决策：放弃 Greasy Fork 新列表）。脚本头部 `@updateURL` 指向 raw 地址——向 main 推送新版本（记得 bump `@version`）后，已安装用户会被 Tampermonkey 自动更新。
 
 ## 内容物
 

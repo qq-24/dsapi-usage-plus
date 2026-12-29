@@ -10,6 +10,7 @@
 // @require      https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js
 // @license      MIT
 // @supportURL   https://github.com/qq-24/dsapi-usage-plus
+// @updateURL    https://raw.githubusercontent.com/qq-24/dsapi-usage-plus/main/deepseek-usage-plus.user.js
 // ==/UserScript==
 
 (function () {
